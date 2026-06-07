@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oxygen:wght@300;400;700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Share+Tech+Mono&family=Space+Grotesk:wght@300..700&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  list-style: none;
+  border: none;
+  font-family: "Roboto", sans-serif;
+  text-decoration: none;
+}
+
+body {
+  background: lightblue;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  max-height: 100vh;
+}
+
+.header {
+  width: 400px;
+  height: 800px;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  &__content {
+    background: #1f1f1f;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    &-avatar {
+      img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+    }
+
+    &-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    &-name {
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    &-status {
+      color: #bdbdbd;
+      font-size: 12px;
+      margin-top: 2px;
+    }
+  }
+}
+
+.main {
+  flex: 1;
+  background-image: url("./public/bg.png");
+  background-size: cover;
+  background-position: center;
+  padding: 15px;
+ 
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    &-message {
+      max-width: 281px;
+      background: #C4BFFF;
+      padding: 5px 10px;
+      border-radius: 15px 15px 15px 0;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      &--my {
+        align-self: flex-end;
+        background: #D0DCFF;
+      }
+    }
+
+    &-text {
+      font-size: 16px;
+      font-weight: 400;
+      color: #000000;
+    }
+
+    &-time {
+      font-size: 14px;
+      font-weight: 400;
+      color: grey;
+      align-self: flex-end;
+      margin-top: 5px;
+    }
+  }
+}
+
+.footer {
+  background: #323232;
+  padding: 10px;
+  &__content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    &-input {
+      flex: 1;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+    &-button {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: #2d2d2d;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      transition: 0.2s;
+      &:hover {
+        background: #444;
+      }
+      img {
+        width: 20px;
+        height: 20px;
+      }
+    }
+  }
+}
+
+.modal {
+    background: #00000059;
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    z-index: 999;
+    &__block{
+        background: #F2F7FF;
+        padding: 24px;
+        width: 312px;
+        border-radius: 28px;
+        &-title{
+            font-size: 24px;
+            font-weight: 400;
+            margin-bottom: 16px;
+        }
+        &-inputs{
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 24px;
+            input{
+                width: 100%;
+                height: 56px;
+                background: #E2EDFF;
+                border-radius: 4px 4px 0 0;
+                border-bottom: 1px solid #1C1B1F;
+                padding: 6px 16px 9px ;
+                font-size: 16px;
+                &::placeholder{
+                    color: #49454F; letter-spacing: 0.5px;
+                }
+            }
+        }
+
+        &-btns{
+            display: flex;
+            justify-content: flex-end;
+             button{
+                    padding: 12px;
+                    color: #CF1B1B;
+                    font-size: 14px;
+                    font-weight: 500;
+                    display: flex;
+                    gap: 8px;
+                    align-items: center;
+                    text-transform: uppercase;
+                    transition: 0.3s;
+                    border-radius: 5px;
+                    &:hover{
+                        background:  #FFE1E1;
+                }
+                &:last-of-type{
+                    color: #6750A4;
+                    &:hover{background: #E6DDFF;}
+                 }
+
+            }
+         }
+    }
+  }
+
